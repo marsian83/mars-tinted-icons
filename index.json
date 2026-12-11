@@ -1935,6 +1935,17 @@
     "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
   },
   {
+    "app_id": "com.mitchellh.ghostty",
+    "name": "Ghostty",
+    "also": [
+      "ghostty"
+    ],
+    "source": "simple-icons",
+    "from": "ghostty",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
     "app_id": "com.jetbrains.Rider",
     "name": "Rider",
     "also": [
@@ -2033,7 +2044,9 @@
   {
     "app_id": "org.getmonero.Monero",
     "name": "Monero GUI",
-    "also": [],
+    "also": [
+      "monero"
+    ],
     "source": "simple-icons",
     "from": "monero",
     "license": "CC-BY-SA-4.0",
