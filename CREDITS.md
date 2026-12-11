@@ -3,10 +3,13 @@
 The logos in `icons/` are one-color versions, recolored and resized, and redrawn or simplified where `index.json` says so. Each of these comes from, or was redrawn after, work under the license named:
 
 - **AB Download Manager** by amir1376 and the AB Download Manager contributors, Apache-2.0, https://github.com/amir1376/ab-download-manager/blob/HEAD/LICENSE
+- **Alacritty** by the Alacritty contributors, Apache-2.0, https://github.com/alacritty/alacritty/blob/HEAD/LICENSE-APACHE
 - **Anki** by Anki Software, LLC, AGPL-3.0-or-later, https://github.com/ankitects/anki/blob/HEAD/LICENSE
 - **Apache NetBeans** by The Apache Software Foundation, Apache-2.0, https://github.com/apache/netbeans/blob/HEAD/LICENSE
+- **balenaEtcher** by Balena, Apache-2.0, https://github.com/balena-io/etcher/blob/HEAD/LICENSE
 - **Bazaar** by the Bazaar contributors, GPL-3.0-or-later, https://github.com/bazaar-org/bazaar/blob/HEAD/COPYING
 - **Bottles** by Bottles Contributors, GPL-3.0-only, https://github.com/bottlesdevs/Bottles/blob/HEAD/COPYING.md
+- **btop** by Aristocratos, Apache-2.0, https://github.com/aristocratos/btop/blob/HEAD/LICENSE
 - **Calculator** by the GNOME Project, GPL-3.0-or-later, https://gitlab.gnome.org/GNOME/gnome-calculator/-/blob/HEAD/COPYING
 - **Camera** by the GNOME Project, GPL-3.0-or-later, https://gitlab.gnome.org/GNOME/snapshot/-/blob/HEAD/LICENSE
 - **chiaki-ng** by Street Pea and the Chiaki contributors, AGPL-3.0-only-OpenSSL, https://github.com/streetpea/chiaki-ng/blob/HEAD/COPYING
@@ -21,6 +24,7 @@ The logos in `icons/` are one-color versions, recolored and resized, and redrawn
 - **Fedora Media Writer** by the Fedora Project, GPL-2.0-or-later, https://github.com/FedoraQt/MediaWriter/blob/HEAD/LICENSE.GPL-2
 - **Flatseal** by Martin Abente Lahaye, GPL-3.0-or-later, https://github.com/tchx84/Flatseal/blob/HEAD/COPYING
 - **Floorp** by CutterKnife and the Floorp Projects, CC-BY-SA-4.0, https://github.com/Floorp-Projects/Floorp/discussions/1676
+- **foot** by Lennard Hofmann, CC-BY-SA-4.0, https://creativecommons.org/licenses/by-sa/4.0/
 - **Gear Lever** by Lorenzo Paderi, GPL-3.0-or-later, https://github.com/mijorus/gearlever/blob/HEAD/COPYING
 - **GNU Emacs** by Nicolas Petton, the Free Software Foundation, GPL-3.0-or-later, https://github.com/emacs-mirror/emacs/blob/HEAD/etc/images/icons/README
 - **GNU Image Manipulation Program** by the GIMP Team, CC-BY-SA-4.0, https://gitlab.gnome.org/GNOME/gimp-data/-/blob/main/images/logo/README.md
@@ -31,11 +35,21 @@ The logos in `icons/` are one-color versions, recolored and resized, and redrawn
 - **Image Viewer** by the GNOME Project (Jakub Steiner), GPL-3.0-or-later, https://gitlab.gnome.org/GNOME/loupe/-/blob/HEAD/COPYING.md
 - **Impression** by Khaleel Al-Adhami, GPL-3.0-only, https://gitlab.com/adhami3310/Impression/-/blob/HEAD/COPYING
 - **Inkscape** by the Inkscape Project, CC-BY-SA-3.0, https://commons.wikimedia.org/wiki/File:Inkscape_Logo.svg
+- **JADX** by skylot, Apache-2.0, https://github.com/skylot/jadx/blob/HEAD/LICENSE
 - **KiCad** by the KiCad Developers, GPL-3.0-or-later, https://gitlab.com/kicad/code/kicad/-/blob/HEAD/LICENSE.README
+- **kitty** by Kovid Goyal, GPL-3.0-only, https://github.com/kovidgoyal/kitty/blob/HEAD/LICENSE
 - **Kiwix** by Wilfredo Rodríguez, CC-BY-SA-3.0, https://commons.wikimedia.org/wiki/File:Kiwix_icon.svg
 - **LACT** by Ilya Zlobintsev, MIT, https://github.com/ilya-zlobintsev/LACT/blob/HEAD/LICENSE
+- **LibreOffice Base** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
+- **LibreOffice Calc** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
+- **LibreOffice Draw** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
+- **LibreOffice Impress** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
+- **LibreOffice Math** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
+- **LibreOffice Writer** by The Document Foundation, MPL-2.0, https://www.libreoffice.org/about-us/licenses/
 - **Luanti** by the Luanti contributors, CC-BY-SA-3.0, https://github.com/luanti-org/luanti/blob/HEAD/LICENSE.txt
 - **melonDS** by the melonDS team, GPL-3.0-or-later, https://github.com/melonDS-emu/melonDS/blob/HEAD/LICENSE
+- **mGBA** by Jeffrey Pfau, MPL-2.0, https://github.com/mgba-emu/mgba/blob/HEAD/LICENSE
+- **micro** by Zachary Yedidia and the micro contributors, MIT, https://github.com/micro-editor/micro/blob/HEAD/LICENSE
 - **Minder** by Trevor Williams, GPL-3.0-or-later, https://github.com/phase1geo/Minder/blob/HEAD/LICENSE
 - **Minecraft Bedrock Launcher** by MrARM and the mcpelauncher contributors, GPL-3.0-only, https://github.com/minecraft-linux/mcpelauncher-manifest/blob/HEAD/LICENSE
 - **Mission Center** by the Mission Center contributors, GPL-3.0-or-later, https://gitlab.com/mission-center-devs/mission-center/-/blob/HEAD/COPYING
@@ -55,18 +69,22 @@ The logos in `icons/` are one-color versions, recolored and resized, and redrawn
 - **Protontricks** by Janne Pulkkinen, GPL-3.0-only, https://github.com/Matoking/protontricks/blob/HEAD/LICENSE
 - **ProtonUp-Qt** by DavidoTek, GPL-3.0-only, https://github.com/DavidoTek/ProtonUp-Qt/blob/HEAD/LICENSE
 - **Resources** by nokyan, GPL-3.0-or-later, https://github.com/nokyan/resources/blob/HEAD/LICENSE
+- **scrcpy** by Genymobile and Romain Vimont, Apache-2.0, https://github.com/Genymobile/scrcpy/blob/HEAD/LICENSE
 - **ScummVM** by the ScummVM Team, GPL-3.0-or-later, https://github.com/scummvm/scummvm/blob/HEAD/COPYING
 - **Shortwave** by Felix Häcker, GPL-3.0-or-later, https://gitlab.gnome.org/World/Shortwave/-/blob/HEAD/COPYING.md
 - **Sunshine** by LizardByte, GPL-3.0-only, https://github.com/LizardByte/Sunshine/blob/HEAD/LICENSE
 - **Ungoogled Chromium** by the ungoogled-chromium authors, BSD-3-Clause, https://github.com/ungoogled-software/ungoogled-chromium/blob/HEAD/LICENSE
+- **VeraCrypt** by AM Crypto, Apache-2.0, https://github.com/veracrypt/VeraCrypt/blob/HEAD/License.txt
 - **Video Downloader** by Unrud, GPL-3.0-or-later, https://github.com/Unrud/video-downloader/blob/HEAD/COPYING
 - **Video Player** by the GNOME Project, GPL-3.0-or-later, https://gitlab.gnome.org/GNOME/showtime/-/blob/HEAD/COPYING
 - **Vinegar** by the Vinegar contributors, GPL-3.0-only, https://github.com/vinegarhq/vinegar/blob/HEAD/LICENSE
 - **Vivaldi** by Vivaldi Technologies, CC-BY-4.0, https://vivaldi.com/press/
 - **Warehouse** by Heliguy, GPL-3.0-only, https://github.com/flattool/warehouse/blob/HEAD/LICENSE
+- **Waydroid** by the Waydroid Project, GPL-3.0-only, https://github.com/waydroid/waydroid/blob/HEAD/LICENSE
 - **Whatsie** by Keshav Bhatt, MIT, https://github.com/keshavbhatt/whatsie/blob/HEAD/LICENSE
 - **Wine** by the Wine project, LGPL-2.1-or-later, https://gitlab.winehq.org/wine/wine/-/blob/HEAD/COPYING.LIB
 - **xemu** by Matt Borgerson and the xemu contributors, GPL-2.0-only, https://github.com/xemu-project/xemu/blob/HEAD/LICENSE
+- **Yazi** by sxyazi, MIT, https://github.com/sxyazi/yazi/blob/HEAD/LICENSE
 - **ZapZap** by Rafael Tosta, GPL-3.0-or-later, https://github.com/rafatosta/zapzap/blob/HEAD/LICENSE
 
 Every other logo comes from [Simple Icons](https://github.com/simple-icons/simple-icons), released under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md), version 16.40.0; a few are our own drawings (Zoom, Plex).

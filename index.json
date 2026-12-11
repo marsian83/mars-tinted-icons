@@ -30,7 +30,8 @@
     "name": "Brave",
     "also": [
       "brave-browser",
-      "brave"
+      "brave",
+      "brave-desktop"
     ],
     "source": "simple-icons",
     "from": "brave",
@@ -341,7 +342,8 @@
     "name": "Proton VPN",
     "also": [
       "proton.vpn.app.gtk",
-      "protonvpn-app"
+      "protonvpn-app",
+      "proton-vpn-logo"
     ],
     "source": "simple-icons",
     "from": "protonvpn",
@@ -1057,7 +1059,9 @@
   {
     "app_id": "com.overwolf.curseforge",
     "name": "CurseForge",
-    "also": [],
+    "also": [
+      "curseforge"
+    ],
     "source": "simple-icons",
     "from": "curseforge",
     "license": "CC0-1.0",
@@ -1078,7 +1082,9 @@
   {
     "app_id": "com.anydesk.Anydesk",
     "name": "AnyDesk",
-    "also": [],
+    "also": [
+      "anydesk"
+    ],
     "source": "simple-icons",
     "from": "anydesk",
     "license": "CC0-1.0",
@@ -1109,7 +1115,8 @@
     "name": "LM Studio",
     "also": [
       "lm-studio",
-      "lmstudio"
+      "lmstudio",
+      "lmstudio-bin"
     ],
     "source": "simple-icons",
     "from": "lmstudio",
@@ -1119,7 +1126,9 @@
   {
     "app_id": "me.proton.Mail",
     "name": "Proton Mail",
-    "also": [],
+    "also": [
+      "proton-mail"
+    ],
     "source": "simple-icons",
     "from": "protonmail",
     "license": "CC0-1.0",
@@ -1414,7 +1423,10 @@
   {
     "app_id": "app.fluxer.Fluxer",
     "name": "Fluxer",
-    "also": [],
+    "also": [
+      "fluxer",
+      "app.fluxer.FluxerDesktop"
+    ],
     "source": "simple-icons",
     "from": "fluxer",
     "license": "CC0-1.0",
@@ -1478,7 +1490,9 @@
   {
     "app_id": "com.google.EarthPro",
     "name": "Google Earth Pro",
-    "also": [],
+    "also": [
+      "google-earth-pro"
+    ],
     "source": "simple-icons",
     "from": "googleearth",
     "license": "CC0-1.0",
@@ -1498,7 +1512,10 @@
   {
     "app_id": "com.usebruno.Bruno",
     "name": "Bruno",
-    "also": [],
+    "also": [
+      "bruno",
+      "com.usebruno.app.Bruno"
+    ],
     "source": "simple-icons",
     "from": "bruno",
     "license": "CC0-1.0",
@@ -1507,7 +1524,9 @@
   {
     "app_id": "app.organicmaps.desktop",
     "name": "Organic Maps",
-    "also": [],
+    "also": [
+      "organicmaps"
+    ],
     "source": "simple-icons",
     "from": "organicmaps",
     "license": "CC0-1.0",
@@ -1538,7 +1557,9 @@
   {
     "app_id": "com.google.ChromeDev",
     "name": "Google Chrome (unstable)",
-    "also": [],
+    "also": [
+      "google-chrome-unstable"
+    ],
     "source": "simple-icons",
     "from": "googlechrome",
     "license": "CC0-1.0",
@@ -1558,7 +1579,10 @@
   {
     "app_id": "chat.simplex.simplex",
     "name": "SimpleX Chat",
-    "also": [],
+    "also": [
+      "simplex-chat",
+      "simplex"
+    ],
     "source": "simple-icons",
     "from": "simplex",
     "license": "CC0-1.0",
@@ -1589,7 +1613,9 @@
   {
     "app_id": "net.blockbench.Blockbench",
     "name": "Blockbench",
-    "also": [],
+    "also": [
+      "blockbench"
+    ],
     "source": "simple-icons",
     "from": "blockbench",
     "license": "CC0-1.0",
@@ -1632,7 +1658,9 @@
   {
     "app_id": "com.bitwig.BitwigStudio",
     "name": "Bitwig Studio",
-    "also": [],
+    "also": [
+      "bitwig-studio"
+    ],
     "source": "simple-icons",
     "from": "bitwig",
     "license": "CC0-1.0",
@@ -1641,7 +1669,9 @@
   {
     "app_id": "org.eclipse.Java",
     "name": "Eclipse IDE for Java Developers",
-    "also": [],
+    "also": [
+      "eclipse"
+    ],
     "source": "simple-icons",
     "from": "eclipseide",
     "license": "CC0-1.0",
@@ -1652,7 +1682,8 @@
     "name": "Sublime Text",
     "also": [
       "sublime_text",
-      "subl"
+      "subl",
+      "sublime-text"
     ],
     "source": "simple-icons",
     "from": "sublimetext",
@@ -1662,7 +1693,9 @@
   {
     "app_id": "com.notesnook.Notesnook",
     "name": "Notesnook",
-    "also": [],
+    "also": [
+      "notesnook"
+    ],
     "source": "simple-icons",
     "from": "notesnook",
     "license": "CC0-1.0",
@@ -1682,7 +1715,9 @@
   {
     "app_id": "com.mastermindzh.tidal-hifi",
     "name": "TIDAL Hi-Fi",
-    "also": [],
+    "also": [
+      "tidal-hifi"
+    ],
     "source": "simple-icons",
     "from": "tidal",
     "license": "CC0-1.0",
@@ -1704,7 +1739,9 @@
   {
     "app_id": "network.loki.Session",
     "name": "Session Desktop",
-    "also": [],
+    "also": [
+      "session-desktop"
+    ],
     "source": "simple-icons",
     "from": "session",
     "license": "CC0-1.0",
@@ -1724,7 +1761,9 @@
   {
     "app_id": "org.kiwix.desktop",
     "name": "Kiwix",
-    "also": [],
+    "also": [
+      "kiwix-desktop"
+    ],
     "source": "simple-icons",
     "from": "kiwix",
     "license": "CC-BY-SA-3.0",
@@ -1745,7 +1784,9 @@
   {
     "app_id": "com.abdownloadmanager.abdownloadmanager",
     "name": "AB Download Manager",
-    "also": [],
+    "also": [
+      "abdownloadmanager"
+    ],
     "source": "simple-icons",
     "from": "abdownloadmanager",
     "license": "Apache-2.0",
@@ -1774,7 +1815,9 @@
   {
     "app_id": "com.tutanota.Tutanota",
     "name": "Tuta (Experimental)",
-    "also": [],
+    "also": [
+      "tutanota-desktop"
+    ],
     "source": "simple-icons",
     "from": "tuta",
     "license": "CC0-1.0",
@@ -1783,7 +1826,10 @@
   {
     "app_id": "dev.aunetx.deezer",
     "name": "Deezer",
-    "also": [],
+    "also": [
+      "deezer-enhanced",
+      "deezer"
+    ],
     "source": "simple-icons",
     "from": "deezer",
     "license": "CC0-1.0",
@@ -1792,7 +1838,9 @@
   {
     "app_id": "edu.mit.Scratch",
     "name": "Scratch",
-    "also": [],
+    "also": [
+      "scratch-desktop"
+    ],
     "source": "simple-icons",
     "from": "scratch",
     "license": "CC0-1.0",
@@ -1801,7 +1849,9 @@
   {
     "app_id": "org.triliumnotes.Trilium",
     "name": "Trilium Notes",
-    "also": [],
+    "also": [
+      "trilium"
+    ],
     "source": "simple-icons",
     "from": "trilium",
     "license": "CC0-1.0",
@@ -1845,7 +1895,9 @@
   {
     "app_id": "com.actualbudget.actual",
     "name": "Actual Budget",
-    "also": [],
+    "also": [
+      "actual"
+    ],
     "source": "simple-icons",
     "from": "actualbudget",
     "license": "CC0-1.0",
@@ -1905,7 +1957,9 @@
   {
     "app_id": "com.termius.Termius",
     "name": "Termius",
-    "also": [],
+    "also": [
+      "termius"
+    ],
     "source": "simple-icons",
     "from": "termius",
     "license": "CC0-1.0",
@@ -2015,7 +2069,9 @@
   {
     "app_id": "com.tradingview.tradingview",
     "name": "TradingView",
-    "also": [],
+    "also": [
+      "tradingview"
+    ],
     "source": "simple-icons",
     "from": "tradingview",
     "license": "CC0-1.0",
@@ -2035,7 +2091,9 @@
   {
     "app_id": "io.beekeeperstudio.Studio",
     "name": "Beekeeper Studio",
-    "also": [],
+    "also": [
+      "beekeeper-studio"
+    ],
     "source": "simple-icons",
     "from": "beekeeperstudio",
     "license": "CC0-1.0",
@@ -2055,7 +2113,10 @@
   {
     "app_id": "io.ente.photos",
     "name": "Ente Photos",
-    "also": [],
+    "also": [
+      "ente-desktop",
+      "ente"
+    ],
     "source": "simple-icons",
     "from": "ente",
     "license": "CC0-1.0",
@@ -2086,7 +2147,9 @@
   {
     "app_id": "net.portswigger.BurpSuite-Community",
     "name": "Burp Suite Community",
-    "also": [],
+    "also": [
+      "burpsuite"
+    ],
     "source": "simple-icons",
     "from": "burpsuite",
     "license": "CC0-1.0",
@@ -2095,7 +2158,9 @@
   {
     "app_id": "io.anytype.anytype",
     "name": "Anytype",
-    "also": [],
+    "also": [
+      "anytype"
+    ],
     "source": "simple-icons",
     "from": "anytype",
     "license": "CC0-1.0",
@@ -2104,7 +2169,9 @@
   {
     "app_id": "com.simplenote.Simplenote",
     "name": "Simplenote",
-    "also": [],
+    "also": [
+      "simplenote"
+    ],
     "source": "simple-icons",
     "from": "simplenote",
     "license": "CC0-1.0",
@@ -2113,7 +2180,10 @@
   {
     "app_id": "org.jitsi.jitsi-meet",
     "name": "Jitsi Meet",
-    "also": [],
+    "also": [
+      "jitsi-meet-desktop",
+      "jitsi-meet"
+    ],
     "source": "simple-icons",
     "from": "jitsi",
     "license": "CC0-1.0",
@@ -2143,7 +2213,9 @@
   {
     "app_id": "com.mongodb.Compass",
     "name": "MongoDB Compass",
-    "also": [],
+    "also": [
+      "mongodb-compass"
+    ],
     "source": "simple-icons",
     "from": "mongodb",
     "license": "CC0-1.0",
@@ -2163,7 +2235,9 @@
   {
     "app_id": "com.icons8.Lunacy",
     "name": "Lunacy",
-    "also": [],
+    "also": [
+      "lunacy"
+    ],
     "source": "simple-icons",
     "from": "lunacy",
     "license": "CC0-1.0",
@@ -2216,7 +2290,9 @@
   {
     "app_id": "com.ticktick.TickTick",
     "name": "TickTick",
-    "also": [],
+    "also": [
+      "ticktick"
+    ],
     "source": "simple-icons",
     "from": "ticktick",
     "license": "CC0-1.0",
@@ -2242,5 +2318,404 @@
     "from": "gnuemacs",
     "license": "GPL-3.0-or-later",
     "license_url": "https://github.com/emacs-mirror/emacs/blob/HEAD/etc/images/icons/README"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.writer",
+    "name": "LibreOffice Writer",
+    "also": [
+      "libreoffice-writer"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficewriter",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.calc",
+    "name": "LibreOffice Calc",
+    "also": [
+      "libreoffice-calc"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficecalc",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.impress",
+    "name": "LibreOffice Impress",
+    "also": [
+      "libreoffice-impress"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficeimpress",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.draw",
+    "name": "LibreOffice Draw",
+    "also": [
+      "libreoffice-draw"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficedraw",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.base",
+    "name": "LibreOffice Base",
+    "also": [
+      "libreoffice-base"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficebase",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.libreoffice.LibreOffice.math",
+    "name": "LibreOffice Math",
+    "also": [
+      "libreoffice-math"
+    ],
+    "source": "simple-icons",
+    "from": "libreofficemath",
+    "license": "MPL-2.0",
+    "license_url": "https://www.libreoffice.org/about-us/licenses/"
+  },
+  {
+    "app_id": "org.vim.Vim",
+    "name": "Vim",
+    "also": [
+      "gvim",
+      "vim"
+    ],
+    "source": "simple-icons",
+    "from": "vim",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "kitty",
+    "name": "kitty",
+    "also": [],
+    "source": "simple-icons",
+    "from": "kitty",
+    "license": "GPL-3.0-only",
+    "license_url": "https://github.com/kovidgoyal/kitty/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "Alacritty",
+    "name": "Alacritty",
+    "also": [],
+    "source": "simple-icons",
+    "from": "alacritty",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/alacritty/alacritty/blob/HEAD/LICENSE-APACHE"
+  },
+  {
+    "app_id": "com.helix_editor.Helix",
+    "name": "Helix",
+    "also": [
+      "helix"
+    ],
+    "source": "simple-icons",
+    "from": "helix",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "org.cmake.CMake",
+    "name": "CMake",
+    "also": [
+      "CMakeSetup",
+      "cmake-gui"
+    ],
+    "source": "simple-icons",
+    "from": "cmake",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "virtualbox",
+    "name": "VirtualBox",
+    "also": [
+      "VBox"
+    ],
+    "source": "simple-icons",
+    "from": "virtualbox",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "org.jupyter.JupyterLab",
+    "name": "JupyterLab",
+    "also": [
+      "jupyterlab",
+      "jupyterlab-desktop",
+      "jupyter-notebook"
+    ],
+    "source": "simple-icons",
+    "from": "jupyter",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "co.anysphere.cursor",
+    "name": "Cursor",
+    "also": [
+      "cursor"
+    ],
+    "source": "simple-icons",
+    "from": "cursor",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "io.podman_desktop.PodmanDesktop",
+    "name": "Podman Desktop",
+    "also": [
+      "podman-desktop"
+    ],
+    "source": "simple-icons",
+    "from": "podman",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "docker-desktop",
+    "name": "Docker Desktop",
+    "also": [],
+    "source": "simple-icons",
+    "from": "docker",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "com.jetbrains.PhpStorm",
+    "name": "PhpStorm",
+    "also": [
+      "phpstorm",
+      "jetbrains-phpstorm"
+    ],
+    "source": "simple-icons",
+    "from": "phpstorm",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "com.jetbrains.GoLand",
+    "name": "GoLand",
+    "also": [
+      "goland",
+      "jetbrains-goland"
+    ],
+    "source": "simple-icons",
+    "from": "goland",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "com.jetbrains.RubyMine",
+    "name": "RubyMine",
+    "also": [
+      "rubymine",
+      "jetbrains-rubymine"
+    ],
+    "source": "simple-icons",
+    "from": "rubymine",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "htop",
+    "name": "htop",
+    "also": [],
+    "source": "simple-icons",
+    "from": "htop",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "com.anthropic.Claude",
+    "name": "Claude",
+    "also": [
+      "claude-desktop",
+      "claude"
+    ],
+    "source": "simple-icons",
+    "from": "claude",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "helium",
+    "name": "Helium",
+    "also": [
+      "helium-browser"
+    ],
+    "source": "simple-icons",
+    "from": "heliumbrowser",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "com.teamviewer.TeamViewer",
+    "name": "TeamViewer",
+    "also": [
+      "teamviewer"
+    ],
+    "source": "simple-icons",
+    "from": "teamviewer",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "nordvpn",
+    "name": "NordVPN",
+    "also": [
+      "nordvpn-gui"
+    ],
+    "source": "simple-icons",
+    "from": "nordvpn",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "also": [],
+    "source": "simple-icons",
+    "from": "davinciresolve",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "aseprite",
+    "name": "Aseprite",
+    "also": [],
+    "source": "simple-icons",
+    "from": "aseprite",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "notion",
+    "name": "Notion",
+    "also": [
+      "notion-app",
+      "com.notion.app.desktop.notion"
+    ],
+    "source": "simple-icons",
+    "from": "notion",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "io.github.Figma_Linux.figma_linux",
+    "name": "Figma Linux",
+    "also": [
+      "figma-linux"
+    ],
+    "source": "simple-icons",
+    "from": "figma",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/simple-icons/simple-icons/blob/HEAD/LICENSE.md"
+  },
+  {
+    "app_id": "btop",
+    "name": "btop",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/aristocratos/btop/blob/HEAD/Img/icon.svg",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/aristocratos/btop/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "yazi",
+    "name": "Yazi",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/sxyazi/yazi/blob/HEAD/assets/logo.png",
+    "license": "MIT",
+    "license_url": "https://github.com/sxyazi/yazi/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "foot",
+    "name": "foot",
+    "also": [
+      "footclient"
+    ],
+    "source": "drawn",
+    "from": "https://codeberg.org/dnkl/foot/src/branch/master/icons/hicolor/scalable/apps/foot.svg",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "app_id": "scrcpy",
+    "name": "scrcpy",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/Genymobile/scrcpy/blob/HEAD/app/data/scrcpy.svg",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Genymobile/scrcpy/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "micro",
+    "name": "micro",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/micro-editor/micro/blob/HEAD/assets/micro-logo-mark.svg",
+    "license": "MIT",
+    "license_url": "https://github.com/micro-editor/micro/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "waydroid",
+    "name": "Waydroid",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/waydroid/waydroid/blob/HEAD/data/AppIcon.png",
+    "license": "GPL-3.0-only",
+    "license_url": "https://github.com/waydroid/waydroid/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "veracrypt",
+    "name": "VeraCrypt",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/veracrypt/VeraCrypt/blob/HEAD/src/Resources/Icons/VeraCrypt-256x256.xpm",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/veracrypt/VeraCrypt/blob/HEAD/License.txt"
+  },
+  {
+    "app_id": "com.github.skylot.jadx",
+    "name": "JADX",
+    "also": [
+      "jadx"
+    ],
+    "source": "drawn",
+    "from": "https://github.com/skylot/jadx/blob/HEAD/jadx-gui/src/main/resources/logos/jadx-logo.svg",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/skylot/jadx/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "io.mgba.mGBA",
+    "name": "mGBA",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/mgba-emu/mgba/blob/HEAD/res/mgba-512.png",
+    "license": "MPL-2.0",
+    "license_url": "https://github.com/mgba-emu/mgba/blob/HEAD/LICENSE"
+  },
+  {
+    "app_id": "balena-etcher",
+    "name": "balenaEtcher",
+    "also": [],
+    "source": "drawn",
+    "from": "https://github.com/balena-io/etcher/blob/HEAD/assets/icon.png",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/balena-io/etcher/blob/HEAD/LICENSE"
   }
 ]
